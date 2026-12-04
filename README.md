@@ -1,4 +1,4 @@
-# 碧蓝航线 Crosswave · 补丁安装器 v1.1.2
+# 碧蓝航线 Crosswave · 补丁安装器 v1.1.3
 
 把「键鼠 / 手柄 UI 实时切换」和「简体中文汉化」两个补丁一次装好，也支持一次卸干净。
 
@@ -19,7 +19,7 @@
 
 ## 二、怎么用
 
-1. 双击 `AzurLane_Crosswave_AutoUI_v1.1.2.exe`（只有一个 exe，随便放在哪个文件夹都能跑）。
+1. 双击 `AzurLane_Crosswave_AutoUI_v1.1.3.exe`（只有一个 exe，随便放在哪个文件夹都能跑）。
    - 如果 Windows 弹「已保护你的电脑」（未签名程序的常规提示），点 **更多信息 → 仍要运行**。
 2. 它会自己找游戏目录：先看 Steam 库（注册表 → `libraryfolders.vdf` → 各盘常见目录），
    再按主程序位置扫一遍固定盘，绿色版放在别的盘也能认出来。
@@ -104,9 +104,9 @@ Unreal Engine 4.13（2016年9月）到 4.21（2018年12月）包含旧版 OpenSS
 给批处理或远程协助用，不需要界面：
 
 ```bat
-AzurLane_Crosswave_AutoUI_v1.1.2.exe --apply      :: 静默安装（自动定位游戏）
-AzurLane_Crosswave_AutoUI_v1.1.2.exe --remove     :: 静默卸载
-AzurLane_Crosswave_AutoUI_v1.1.2.exe --apply --target "D:\SteamLibrary\steamapps\common\Azur Lane Crosswave"
+AzurLane_Crosswave_AutoUI_v1.1.3.exe --apply      :: 静默安装（自动定位游戏）
+AzurLane_Crosswave_AutoUI_v1.1.3.exe --remove     :: 静默卸载
+AzurLane_Crosswave_AutoUI_v1.1.3.exe --apply --target "D:\SteamLibrary\steamapps\common\Azur Lane Crosswave"
 ```
 
 过程和结果写在 exe 旁边的 `apply.log`，最后一行是 `RESULT=OK` 或 `RESULT=FAIL code=N`。
@@ -139,7 +139,7 @@ AzurLane_Crosswave_AutoUI_v1.1.2.exe --apply --target "D:\SteamLibrary\steamapps
 ## 九、目录说明
 
 ```
-AzurLane_Crosswave_AutoUI_v1.1.2.exe   ← 双击这个，整个程序就这一个文件
+AzurLane_Crosswave_AutoUI_v1.1.3.exe   ← 双击这个，整个程序就这一个文件
 README.md                              ← 本文件
 config\ui.json                         ← 可选：切换过语言 / 主题后自动生成，记住你的选择
 ```
